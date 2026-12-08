@@ -1,5 +1,7 @@
 # A Practical Guide To AI Alignment
 
+### How To Align A Super Intelligence To Human Intent
+
 **Authored by David A. Johnston**
 
 *Version 0.2, 8 December 2026. Companion to "Agentic First Cybersecurity For A Post Super Intelligence World" (SmartAgentProtocol/AgenticCyberSecurity).*
